@@ -73,6 +73,15 @@ Todo se ajusta por separado para el **Overworld**, el **Nether** y el **End**.
 - También puedes poner `level-type=customized-biomes-mod\:prototipo` en `server.properties` para crear un mundo "Custom +" con los ajustes iniciales.
 - Ojo: en 26.4 los servidores nuevos traen `white-list=true` por defecto.
 
+## Comunidad y avisos de fallos
+
+- Avisa de fallos o envía sugerencias: [GitHub Issues](https://github.com/orlancst/customized-biomes-mod/issues)
+- Servidor de Discord: https://discord.gg/8M2GrHqkJT
+
+## Apoyo
+
+Si te gusta el mod y quieres apoyar mis proyectos, puedes invitarme a un café en [Ko-fi](https://ko-fi.com/orlancssst). ¡Gracias!
+
 ## Idiomas
 
 Inglés, español (España y México), alemán, francés (Francia y Canadá), italiano, portugués (Brasil y Portugal), sueco, danés, noruego, ruso, japonés y coreano.

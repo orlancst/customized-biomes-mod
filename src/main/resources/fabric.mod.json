@@ -8,8 +8,9 @@
 		"orlancssst"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"homepage": "https://github.com/orlancst/customized-biomes-mod",
+		"sources": "https://github.com/orlancst/customized-biomes-mod",
+		"issues": "https://github.com/orlancst/customized-biomes-mod/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/customized-biomes-mod/icon.png",
