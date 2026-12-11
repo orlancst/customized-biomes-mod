@@ -1,0 +1,97 @@
+{
+  "dimensions": {
+    "minecraft:overworld": {
+      "type": "minecraft:overworld",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:overworld",
+        "biome_source": {
+          "type": "customized-biomes-mod:weighted",
+          "cell_size": 256,
+          "biomes": [
+            { "biome": "minecraft:badlands", "weight": 193 },
+            { "biome": "minecraft:bamboo_jungle", "weight": 193 },
+            { "biome": "minecraft:beach", "weight": 193 },
+            { "biome": "minecraft:birch_forest", "weight": 193 },
+            { "biome": "minecraft:cherry_grove", "weight": 193 },
+            { "biome": "minecraft:cold_ocean", "weight": 193 },
+            { "biome": "minecraft:dappled_forest", "weight": 193 },
+            { "biome": "minecraft:dark_forest", "weight": 193 },
+            { "biome": "minecraft:deep_cold_ocean", "weight": 193 },
+            { "biome": "minecraft:deep_frozen_ocean", "weight": 193 },
+            { "biome": "minecraft:deep_lukewarm_ocean", "weight": 193 },
+            { "biome": "minecraft:deep_ocean", "weight": 193 },
+            { "biome": "minecraft:desert", "weight": 193 },
+            { "biome": "minecraft:eroded_badlands", "weight": 193 },
+            { "biome": "minecraft:flower_forest", "weight": 193 },
+            { "biome": "minecraft:forest", "weight": 193 },
+            { "biome": "minecraft:frozen_ocean", "weight": 192 },
+            { "biome": "minecraft:frozen_peaks", "weight": 192 },
+            { "biome": "minecraft:frozen_river", "weight": 192 },
+            { "biome": "minecraft:grove", "weight": 192 },
+            { "biome": "minecraft:ice_spikes", "weight": 192 },
+            { "biome": "minecraft:jagged_peaks", "weight": 192 },
+            { "biome": "minecraft:jungle", "weight": 192 },
+            { "biome": "minecraft:lukewarm_ocean", "weight": 192 },
+            { "biome": "minecraft:mangrove_swamp", "weight": 192 },
+            { "biome": "minecraft:meadow", "weight": 192 },
+            { "biome": "minecraft:mushroom_fields", "weight": 192 },
+            { "biome": "minecraft:ocean", "weight": 192 },
+            { "biome": "minecraft:old_growth_birch_forest", "weight": 192 },
+            { "biome": "minecraft:old_growth_pine_taiga", "weight": 192 },
+            { "biome": "minecraft:old_growth_spruce_taiga", "weight": 192 },
+            { "biome": "minecraft:pale_garden", "weight": 192 },
+            { "biome": "minecraft:plains", "weight": 192 },
+            { "biome": "minecraft:river", "weight": 192 },
+            { "biome": "minecraft:savanna", "weight": 192 },
+            { "biome": "minecraft:savanna_plateau", "weight": 192 },
+            { "biome": "minecraft:snowy_beach", "weight": 192 },
+            { "biome": "minecraft:snowy_plains", "weight": 192 },
+            { "biome": "minecraft:snowy_slopes", "weight": 192 },
+            { "biome": "minecraft:snowy_taiga", "weight": 192 },
+            { "biome": "minecraft:sparse_jungle", "weight": 192 },
+            { "biome": "minecraft:stony_peaks", "weight": 192 },
+            { "biome": "minecraft:stony_shore", "weight": 192 },
+            { "biome": "minecraft:sunflower_plains", "weight": 192 },
+            { "biome": "minecraft:swamp", "weight": 192 },
+            { "biome": "minecraft:taiga", "weight": 192 },
+            { "biome": "minecraft:warm_ocean", "weight": 192 },
+            { "biome": "minecraft:windswept_forest", "weight": 192 },
+            { "biome": "minecraft:windswept_gravelly_hills", "weight": 192 },
+            { "biome": "minecraft:windswept_hills", "weight": 192 },
+            { "biome": "minecraft:windswept_savanna", "weight": 192 },
+            { "biome": "minecraft:wooded_badlands", "weight": 192 }
+          ],
+          "caves": [
+            { "biome": "minecraft:deep_dark", "weight": 1000 },
+            { "biome": "minecraft:dripstone_caves", "weight": 1000 },
+            { "biome": "minecraft:ice_caves", "weight": 1000 },
+            { "biome": "minecraft:lush_caves", "weight": 1000 },
+            { "biome": "minecraft:sulfur_caves", "weight": 1000 }
+          ]
+        }
+      }
+    },
+    "minecraft:the_nether": {
+      "type": "minecraft:the_nether",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:nether",
+        "biome_source": {
+          "type": "minecraft:multi_noise",
+          "preset": "minecraft:nether"
+        }
+      }
+    },
+    "minecraft:the_end": {
+      "type": "minecraft:the_end",
+      "generator": {
+        "type": "minecraft:noise",
+        "settings": "minecraft:end",
+        "biome_source": {
+          "type": "minecraft:the_end"
+        }
+      }
+    }
+  }
+}

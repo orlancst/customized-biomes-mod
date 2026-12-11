@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "customized-biomes-mod",
+	"version": "${version}",
+	"name": "Customized Biomes Mod",
+	"description": "(Beta) Adds the \"Custom +\" world type: choose which biomes appear and how much of the world each one covers, plus structures, chest loot and mob spawning, for the Overworld, the Nether and the End.",
+	"authors": [
+		"orlancssst"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/customized-biomes-mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.customized.biomes.mod.CustomizedBiomesMod"
+		],
+		"client": [
+			"com.customized.biomes.mod.client.CustomizedBiomesModClient"
+		]
+	},
+	"mixins": [
+		"customized-biomes-mod.mixins.json",
+		{
+			"config": "customized-biomes-mod.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.4",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

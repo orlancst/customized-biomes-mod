@@ -1,0 +1,33 @@
+{
+	"required": true,
+	"package": "com.customized.biomes.mod.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"CatSpawnerMixin",
+		"ChunkGeneratorMixin",
+		"ExampleMixin",
+		"GolemSensorMixin",
+		"LocalMobCapAccessor",
+		"LootTableMixin",
+		"MobCountsAccessor",
+		"NaturalSpawnerAccessor",
+		"NaturalSpawnerMixin",
+		"NoiseBasedChunkGeneratorMixin",
+		"RandomStateMixin",
+		"ServerLevelMixin",
+		"SpawnStateAccessor",
+		"SpawnStateMixin",
+		"SpreadingPlacementAccessor",
+		"StructureStateAccessor",
+		"StructureTemplateMixin",
+		"VillageSiegeMixin",
+		"VillagerMixin",
+		"WorldDimensionsMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
